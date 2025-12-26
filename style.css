@@ -1,0 +1,42 @@
+h1{
+    color: green;
+}
+#a1,#a4{
+    color: white;
+    background: olive;
+    font-size: 20px;
+    border: 2px solid black;
+}
+#a2,#a5{
+    color: white;
+    background: maroon;
+    font-size: 20px;
+    border: 2px solid black;
+}
+#a3,#a6{
+    color: white;
+    background: fuchsia;
+    font-size: 20px;
+    border: 2px solid black;
+}
+#a7{
+    color: white;
+    background: teal;
+    font-size: 20px;
+    border: 2px solid black;
+}
+#a8{
+    color: white;
+    background: navy;
+    font-size: 20px;
+    border: 2px solid black;
+}
+#a9{
+    color: white;
+    background: purple;
+    font-size: 20px;
+    border: 2px solid black;
+}
+body{
+    background-color: #f0f8ff;
+}
